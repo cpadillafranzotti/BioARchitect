@@ -140,7 +140,7 @@ Sharing it, citing it or sending feedback also helps a lot!
 
 ## Using BioARchitect in a class or talk?
 
-Go ahead! Please mention **BioARchitect by Carla Padilla Franzotti** and link to the [demo](https://cpadillafranzotti.github.io/BioARchitect/). I'd love to hear how you used it.
+Go ahead! Please mention **BioARchitect by Carla Padilla Franzotti** and link to the [demo]([https://cpadillafranzotti.github.io/BioARchitect/](https://cpadillafranzotti.github.io/atlas/)). I'd love to hear how you used it.
 
 ## Embed BioARchitect in your website
 
