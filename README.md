@@ -15,6 +15,10 @@ BioARchitect is a web-based viewer that brings proteins, nucleic acids and small
   <a href="https://cpadillafranzotti.github.io/BioARchitect/" target="_blank">
     <img src="https://img.shields.io/badge/VIEW_LIVE_DEMO-0053d6?style=for-the-badge" alt="Try Live Demo">
   </a>
+  &nbsp;
+  <a href="https://cpadillafranzotti.github.io/atlas/" target="_blank">
+    <img src="https://img.shields.io/badge/EXPLORE_THE_ATLAS-6f42c1?style=for-the-badge" alt="Explore the Atlas">
+  </a>
 </p>
 
 <p align="center">
@@ -26,6 +30,16 @@ BioARchitect is a web-based viewer that brings proteins, nucleic acids and small
 1. Open the demo on your phone.
 2. Pick a database and type an ID or a name, or tap one of the examples.
 3. Tap **View in AR**, point your phone at the floor or a table, and move it slowly until the molecule appears.
+
+## 🗺️ Explore the Atlas
+
+Not sure where to start? Browse the **[BioARchitect Atlas](https://cpadillafranzotti.github.io/atlas/)**, a curated collection of molecular structures ready to inspect in 3D and augmented reality—ideal for self-guided exploration, classes, and talks.
+
+<p align="left">
+  <a href="https://cpadillafranzotti.github.io/atlas/" target="_blank">
+    <img src="https://img.shields.io/badge/OPEN_BIOARCHITECT_ATLAS-6f42c1?style=for-the-badge" alt="Open BioARchitect Atlas">
+  </a>
+</p>
 
 ## Try these
 
@@ -140,35 +154,14 @@ Sharing it, citing it or sending feedback also helps a lot!
 
 ## Using BioARchitect in a class or talk?
 
-Go ahead! Please mention **BioARchitect by Carla Padilla Franzotti** and link to the [demo]([https://cpadillafranzotti.github.io/BioARchitect/](https://cpadillafranzotti.github.io/atlas/)). I'd love to hear how you used it.
+Go ahead! Please mention **BioARchitect by Carla Padilla Franzotti** and link to the [demo](https://cpadillafranzotti.github.io/BioARchitect/) or the [Atlas](https://cpadillafranzotti.github.io/atlas/). I'd love to hear how you used it.
 
 ## Embed BioARchitect in your website
 
 You can show BioARchitect inside your own website, course page or blog with an `iframe`. Add `embed=1` to show only the viewer, with a small *Open in BioARchitect ↗* link:
 
 ```html
-<iframe src="https://cpadillafranzotti.github.io/BioARchitect/?pdb=4HHB&style=surface&color=charge&embed=1"
+<iframe src="[https://cpadillafranzotti.github.io/BioARchitect/?pdb=4HHB&style=surface&color=charge&embed=1](https://cpadillafranzotti.github.io/BioARchitect/?pdb=4HHB&style=surface&color=charge&embed=1)"
         width="100%" height="600" style="border:0"
         allow="xr-spatial-tracking; fullscreen; web-share; clipboard-write"
         title="Hemoglobin in BioARchitect"></iframe>
-```
-
-- **Choose what it shows** with the same options as a shared link: `pdb=`, `alphafold=` or `pubchem=`, plus `style=` and `color=`. The easiest way: open the structure in BioARchitect, set it up, tap **Share** and copy the link.
-- **Language:** add `&lang=es` for Spanish or `&lang=en` for English.
-- **Light or dark:** add `&theme=dark` or `&theme=light` to match your site. Without it, the viewer follows the visitor's system setting.
-- **Keep `allow="xr-spatial-tracking"`** so AR can start on Android. On iPhone, AR opens from the *Open in BioARchitect ↗* link.
-- Embedding the live demo in educational and non-commercial websites is welcome, with credit to **BioARchitect by Carla Padilla Franzotti**.
-
-## Data Sources
-
-- **[RCSB PDB](https://www.rcsb.org/)**: experimental macromolecular structures, de novo design search and ligand names (Public Domain / CC0).
-- **[AlphaFold DB](https://alphafold.ebi.ac.uk/)**: predicted protein structure models by UniProt accession ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
-- **[PubChem](https://pubchem.ncbi.nlm.nih.gov/)**: small molecules by name or CID (Public Domain).
-
-## 📄 License
-
-This project is distributed under the terms of the **Academic Evaluation License – All Rights Reserved**. See the [LICENCE](LICENCE) file for more details.
-
-## Author
-
-Created by [Carla Padilla Franzotti](https://cpadillafranzotti.github.io/) · © 2025–2026
