@@ -1,0 +1,10 @@
+Copyright (c) 2026 Carla Luciana Padilla Franzotti. All rights reserved.
+
+This repository (source code, texts, illustrations, drawings, photographs, data and
+design) is not licensed for reuse. No part of it may be copied, modified, distributed
+or used to build other works without prior written permission from the author.
+
+Published research outputs (papers, posters, datasets) are distributed under the
+licences stated in their own records (e.g. Zenodo, journals).
+
+Contact: carlastembio@gmail.com
